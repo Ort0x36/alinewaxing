@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://alinewaxing.vercel.app/sitemap.xml
